@@ -48,3 +48,8 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+
+This is Babajimi Odumuyiwa's Project and this is the video link which shows the required features of the App
+
+https://drive.google.com/file/d/1pd2ZGX9ZcNb2ARvByH5nxJ5Xc8sRbFcs/view?usp=drive_link
